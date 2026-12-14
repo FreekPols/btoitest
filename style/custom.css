@@ -89,3 +89,12 @@ body {
     font-weight: bold;
   }
 }
+
+.myst-exercise-title > a {
+    font-size: 0;
+}
+
+.myst-exercise-title > a::before {
+    content: "Opdracht";
+    font-size: 1rem;
+}
