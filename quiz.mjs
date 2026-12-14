@@ -25,7 +25,7 @@ function render({ model, el }) {
     b.onclick = () => {
       btns.forEach((x) => (x.className = ''));
       b.className = i === right ? 'ok' : 'no';
-      msg.textContent = i === right ? `Klopt! ${why}` : 'Onjuist, probeer opnieuw.';
+      msg.textContent = i === right ? `Klopt! ${why}` : 'Onjuist. Bekijk de hint.';
     };
     return b;
   });
